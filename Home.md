@@ -27,3 +27,4 @@ Im trying to extend `ip link` command so that it would be possible to also set a
     ip link add testwg type wireguard listen-port 51820 private-key /tmp/wg.key
     ip link set testwg type wireguard peer KEYKEY endpoint 10.0.0.1:51821 allowed-ips 192.168.0.1/24
 
+So basicaly clone the `wg set` command into `iproute2`. Other `wg` tool features probably will not be ported over.
